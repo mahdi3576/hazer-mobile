@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "HAZER",
+    "slug": "hazer-mobile",
+    "scheme": "hazer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "HAZER برای تحلیل تصویری به دسترسی عکس‌ها نیاز دارد.",
+          "cameraPermission": "HAZER برای گرفتن تصویر به دسترسی دوربین نیاز دارد."
+        }
+      ],
+      "expo-secure-store",
+      "expo-sqlite"
+    ],
+    "android": {
+      "package": "com.mahdi3576.hazer",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#090D16"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.mahdi3576.hazer",
+      "supportsTablet": true
+    },
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
